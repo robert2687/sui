@@ -15,7 +15,7 @@ bcs = "0.1.4"
 better_any = "0.1.1"
 bitvec = "0.19.4"
 byteorder = "1.4.3"
-bytes = "1.0.1"
+bytes = "1.11.1"
 chrono = "0.4.19"
 clap = { version = "4", features = ["derive"] }
 codespan = "0.11.1"
@@ -93,18 +93,18 @@ tempfile = "3.2.0"
 tera = "1.16.0"
 thiserror = "1.0.24"
 tiny-keccak = { version = "2.0.2", features = ["sha3"] }
-tokio = { version = "1.18.2", features = ["full"] }
+tokio = { version = "1.28.2", features = ["full"] }
 toml = "0.5.8"
 toml_edit =  { version = "0.14.3", features = ["easy"] }
 tracing = "0.1.26"
-tracing-subscriber = { version = "0.3.15", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
 treeline = "0.1.0"
 tui = "0.17.0"
 uint = "0.9.4"
 url = "2.2.2"
 variant_count = "1.1.0"
 walkdir = "2.3.1"
-whoami = { version = "1.2.1" }
+whoami = { version = "1.5.0" }
 x25519-dalek = { version = "0.1.0", package = "x25519-dalek-fiat", default-features = false, features = ["std", "u64_backend"] }
 z3tracer = "0.8.0"
 
