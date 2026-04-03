@@ -39,7 +39,7 @@
 		"@wallet-standard/core": "1.0.3"
 	},
 	"devDependencies": {
-		"tsup": "^7.1.0",
+		"tsup": "^8.3.5",
 		"typescript": "^5.1.6"
 	}
 }
